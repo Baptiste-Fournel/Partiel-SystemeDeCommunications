@@ -1,0 +1,12 @@
+{
+  "name": "shopease-notification-system",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/testFile.js",
+  "scripts": {
+    "start": "node src/testFile.js"
+  },
+  "author": "",
+  "license": "MIT"
+}
+
